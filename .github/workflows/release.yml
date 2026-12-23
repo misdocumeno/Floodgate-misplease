@@ -52,7 +52,7 @@ jobs:
           files: dist/floodgate-sqlite-database.jar
           generate_release_notes: true
           body: |
-            Temporary fork of GeyserMC/Floodgate @ 81b65cc (2.2.5).
+            Temporary fork of GeyserMC/Floodgate @ 822957f (2.2.5, includes 26.4 support).
 
             Fix: `SqliteDatabase` injects `dataDirectory` with `com.google.inject`
             so own-linking works on Velocity 4 / Guice 7 (upstream still on

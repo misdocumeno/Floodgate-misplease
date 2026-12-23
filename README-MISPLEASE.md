@@ -1,7 +1,7 @@
 # Floodgate-misplease
 
 Temporary public fork of [GeyserMC/Floodgate](https://github.com/GeyserMC/Floodgate)
-for misplease Velocity 4.3.
+for misplease Velocity 4.3, based on upstream `822957f` (26.4 support, version 2.2.5).
 
 ## Why
 
